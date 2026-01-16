@@ -1,0 +1,12 @@
+.loading{
+    margin-top: 10rem;
+    font-size: 200%;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.linkStyle{
+    text-decoration: none;
+}
